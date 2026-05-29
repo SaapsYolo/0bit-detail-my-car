@@ -31,7 +31,7 @@ async function main() {
     await prisma.systemSetting.upsert({
       where:  { key: "app_name" },
       update: {},
-      create: { key: "app_name", value: "My App" },
+      create: { key: "app_name", value: "Detail My Car" },
     });
 
     const password   = await hash("SuperAdmin123!", 12);

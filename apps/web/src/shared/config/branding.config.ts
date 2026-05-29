@@ -1,6 +1,6 @@
 export const BRAND = {
-  name:     "YourApp",
-  tagline:  "Your product tagline goes here.",
-  logoMark: "Y",
+  name:     "Detail My Car",
+  tagline:  "Professional car detailing services.",
+  logoMark: "D",
   year:     new Date().getFullYear(),
 } as const;
