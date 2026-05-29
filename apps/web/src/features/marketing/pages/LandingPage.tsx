@@ -44,13 +44,13 @@ function Hero() {
         lineHeight: 1.05, letterSpacing: "-0.03em",
         maxWidth: "800px", marginBottom: "24px",
       }}>
-        Built for teams that{" "}
+        Protecting Your Investment,{" "}
         <span style={{
           background: "linear-gradient(135deg, var(--color-accent), var(--color-accent-hover))",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
         }}>
-          move fast
+          One Detail at a Time.
         </span>
       </h1>
 
@@ -67,11 +67,11 @@ function Hero() {
           borderRadius: "10px", fontSize: "15px", fontWeight: 700,
           color: "var(--color-accent-text)", textDecoration: "none",
         }}>
-          Start a project
+          Become a client
         </Link>
         <a href="#work" style={{
           padding: "14px 32px",
-          background: "rgba(255,255,255,0.06)",
+          background: "rgba(255, 255, 255, 0.06)",
           border: "1px solid rgba(255,255,255,0.1)",
           borderRadius: "10px", fontSize: "15px", fontWeight: 600,
           color: "#fff", textDecoration: "none",
@@ -86,9 +86,9 @@ function Hero() {
         flexWrap: "wrap", justifyContent: "center",
       }}>
         {[
-          { value: "50+", label: "Projects shipped" },
-          { value: "98%", label: "Client satisfaction" },
-          { value: "< 2wk", label: "Average kickoff" },
+          { value: "20+", label: "Vehicles detailed" },
+          { value: "100%", label: "Client satisfaction" },
+          { value: "4hrs", label: "Average detailing" },
         ].map(({ value, label }) => (
           <div key={label} style={{ textAlign: "center" }}>
             <div style={{ fontSize: "32px", fontWeight: 800, color: "#fff", letterSpacing: "-0.02em" }}>{value}</div>
